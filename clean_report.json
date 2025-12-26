@@ -1,0 +1,5008 @@
+{
+  "total_images": 500,
+  "authentic_images": 156,
+  "fake_images": 344,
+  "authenticity_rate": 0.312,
+  "detailed_results": [
+    {
+      "is_authentic": false,
+      "confidence": 0.8205247521400452,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8205247521400452,
+        "authentic": 0.17947523295879364
+      },
+      "filename": "000000000285.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8617954850196838,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8617954850196838,
+        "authentic": 0.1382044553756714
+      },
+      "filename": "000000001000.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.790244460105896,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.790244460105896,
+        "authentic": 0.20975546538829803
+      },
+      "filename": "000000001425.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7771943807601929,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7771943807601929,
+        "authentic": 0.22280560433864594
+      },
+      "filename": "000000002587.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7767419219017029,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7767419219017029,
+        "authentic": 0.22325798869132996
+      },
+      "filename": "000000003255.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5038728713989258,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5038728713989258,
+        "authentic": 0.49612703919410706
+      },
+      "filename": "000000003661.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5457949638366699,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4542050063610077,
+        "authentic": 0.5457949638366699
+      },
+      "filename": "000000003934.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6172232627868652,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6172232627868652,
+        "authentic": 0.38277673721313477
+      },
+      "filename": "000000005037.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6311812996864319,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6311812996864319,
+        "authentic": 0.3688187003135681
+      },
+      "filename": "000000005193.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5614026784896851,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5614026784896851,
+        "authentic": 0.43859735131263733
+      },
+      "filename": "000000006040.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9520958662033081,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9520958662033081,
+        "authentic": 0.04790414124727249
+      },
+      "filename": "000000007088.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6406204104423523,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.35937952995300293,
+        "authentic": 0.6406204104423523
+      },
+      "filename": "000000009378.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5314766764640808,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5314766764640808,
+        "authentic": 0.4685232639312744
+      },
+      "filename": "000000010583.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5740607380867004,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5740607380867004,
+        "authentic": 0.42593929171562195
+      },
+      "filename": "000000010764.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7288870215415955,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7288870215415955,
+        "authentic": 0.27111297845840454
+      },
+      "filename": "000000013597.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5113391876220703,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4886607825756073,
+        "authentic": 0.5113391876220703
+      },
+      "filename": "000000014888.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7340658903121948,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7340658903121948,
+        "authentic": 0.2659340500831604
+      },
+      "filename": "000000015272.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.786920428276062,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.786920428276062,
+        "authentic": 0.21307961642742157
+      },
+      "filename": "000000015751.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5364450812339783,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5364450812339783,
+        "authentic": 0.46355491876602173
+      },
+      "filename": "000000017436.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5901763439178467,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5901763439178467,
+        "authentic": 0.4098237454891205
+      },
+      "filename": "000000018150.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6626620292663574,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6626620292663574,
+        "authentic": 0.33733803033828735
+      },
+      "filename": "000000018833.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5854609608650208,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5854609608650208,
+        "authentic": 0.4145389497280121
+      },
+      "filename": "000000019924.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5705678462982178,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5705678462982178,
+        "authentic": 0.429432213306427
+      },
+      "filename": "000000021879.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7279858589172363,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.27201414108276367,
+        "authentic": 0.7279858589172363
+      },
+      "filename": "000000022479.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9751020669937134,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9751020669937134,
+        "authentic": 0.024897929280996323
+      },
+      "filename": "000000022623.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9179707765579224,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9179707765579224,
+        "authentic": 0.08202921599149704
+      },
+      "filename": "000000025057.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8744522333145142,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8744522333145142,
+        "authentic": 0.12554775178432465
+      },
+      "filename": "000000028809.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6321494579315186,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6321494579315186,
+        "authentic": 0.36785057187080383
+      },
+      "filename": "000000030504.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9785030484199524,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9785030484199524,
+        "authentic": 0.021496888250112534
+      },
+      "filename": "000000031118.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5924627780914307,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.40753722190856934,
+        "authentic": 0.5924627780914307
+      },
+      "filename": "000000032038.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6530038714408875,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6530038714408875,
+        "authentic": 0.34699615836143494
+      },
+      "filename": "000000032285.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6231873631477356,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6231873631477356,
+        "authentic": 0.3768126368522644
+      },
+      "filename": "000000032735.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6896028518676758,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6896028518676758,
+        "authentic": 0.3103971481323242
+      },
+      "filename": "000000032861.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5921343564987183,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5921343564987183,
+        "authentic": 0.4078656733036041
+      },
+      "filename": "000000034139.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6077881455421448,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6077881455421448,
+        "authentic": 0.3922119140625
+      },
+      "filename": "000000035963.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7556530237197876,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7556530237197876,
+        "authentic": 0.24434694647789001
+      },
+      "filename": "000000036844.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9322695732116699,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9322695732116699,
+        "authentic": 0.06773044168949127
+      },
+      "filename": "000000040757.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6252937316894531,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6252937316894531,
+        "authentic": 0.37470629811286926
+      },
+      "filename": "000000042102.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6468461155891418,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6468461155891418,
+        "authentic": 0.3531539738178253
+      },
+      "filename": "000000044699.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8413222432136536,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8413222432136536,
+        "authentic": 0.15867777168750763
+      },
+      "filename": "000000045070.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6747784614562988,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.32522153854370117,
+        "authentic": 0.6747784614562988
+      },
+      "filename": "000000046048.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6165221929550171,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3834778666496277,
+        "authentic": 0.6165221929550171
+      },
+      "filename": "000000046804.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6413367390632629,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6413367390632629,
+        "authentic": 0.35866329073905945
+      },
+      "filename": "000000046872.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7521630525588989,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7521630525588989,
+        "authentic": 0.24783693253993988
+      },
+      "filename": "000000050149.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7632244229316711,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7632244229316711,
+        "authentic": 0.23677556216716766
+      },
+      "filename": "000000050679.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9577040076255798,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9577040076255798,
+        "authentic": 0.042296018451452255
+      },
+      "filename": "000000050896.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6180444955825806,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3819555342197418,
+        "authentic": 0.6180444955825806
+      },
+      "filename": "000000051712.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8704820275306702,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8704820275306702,
+        "authentic": 0.12951801717281342
+      },
+      "filename": "000000051938.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7055038809776306,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7055038809776306,
+        "authentic": 0.2944961488246918
+      },
+      "filename": "000000054628.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.751555860042572,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.751555860042572,
+        "authentic": 0.2484441101551056
+      },
+      "filename": "000000055950.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.733223021030426,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.26677703857421875,
+        "authentic": 0.733223021030426
+      },
+      "filename": "000000056127.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5057063698768616,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5057063698768616,
+        "authentic": 0.49429357051849365
+      },
+      "filename": "000000058384.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.898025393486023,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.898025393486023,
+        "authentic": 0.10197461396455765
+      },
+      "filename": "000000060932.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7344368100166321,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7344368100166321,
+        "authentic": 0.2655632197856903
+      },
+      "filename": "000000061108.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7027241587638855,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2972758412361145,
+        "authentic": 0.7027241587638855
+      },
+      "filename": "000000061418.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7126576900482178,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.28734228014945984,
+        "authentic": 0.7126576900482178
+      },
+      "filename": "000000062808.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5588798522949219,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5588798522949219,
+        "authentic": 0.44112011790275574
+      },
+      "filename": "000000063552.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.816651463508606,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.816651463508606,
+        "authentic": 0.18334855139255524
+      },
+      "filename": "000000064462.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8982669711112976,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8982669711112976,
+        "authentic": 0.10173307359218597
+      },
+      "filename": "000000064495.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.503132164478302,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.503132164478302,
+        "authentic": 0.496867835521698
+      },
+      "filename": "000000065074.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6410167217254639,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3589833080768585,
+        "authentic": 0.6410167217254639
+      },
+      "filename": "000000066817.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7423273324966431,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7423273324966431,
+        "authentic": 0.25767266750335693
+      },
+      "filename": "000000066886.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7899028062820435,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7899028062820435,
+        "authentic": 0.21009719371795654
+      },
+      "filename": "000000067180.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7788358330726624,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7788358330726624,
+        "authentic": 0.22116413712501526
+      },
+      "filename": "000000067406.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.741152822971344,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.741152822971344,
+        "authentic": 0.25884711742401123
+      },
+      "filename": "000000071451.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8541383743286133,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.1458616852760315,
+        "authentic": 0.8541383743286133
+      },
+      "filename": "000000075393.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8901486992835999,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8901486992835999,
+        "authentic": 0.10985133796930313
+      },
+      "filename": "000000075612.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6468234658241272,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6468234658241272,
+        "authentic": 0.3531765937805176
+      },
+      "filename": "000000076211.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.577774167060852,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.577774167060852,
+        "authentic": 0.4222258925437927
+      },
+      "filename": "000000078843.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9506244659423828,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9506244659423828,
+        "authentic": 0.04937553405761719
+      },
+      "filename": "000000078959.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8902087807655334,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8902087807655334,
+        "authentic": 0.10979127138853073
+      },
+      "filename": "000000079034.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6386523246765137,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6386523246765137,
+        "authentic": 0.3613477051258087
+      },
+      "filename": "000000080153.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5463240742683411,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5463240742683411,
+        "authentic": 0.4536759853363037
+      },
+      "filename": "000000081394.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.728966236114502,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.728966236114502,
+        "authentic": 0.27103376388549805
+      },
+      "filename": "000000085682.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6580721139907837,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6580721139907837,
+        "authentic": 0.3419278562068939
+      },
+      "filename": "000000088218.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9449722170829773,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9449722170829773,
+        "authentic": 0.0550278015434742
+      },
+      "filename": "000000088250.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6248441338539124,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6248441338539124,
+        "authentic": 0.37515586614608765
+      },
+      "filename": "000000089271.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.619046688079834,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3809533417224884,
+        "authentic": 0.619046688079834
+      },
+      "filename": "000000091406.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7898587584495544,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.21014122664928436,
+        "authentic": 0.7898587584495544
+      },
+      "filename": "000000091619.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6406353712081909,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3593645989894867,
+        "authentic": 0.6406353712081909
+      },
+      "filename": "000000093261.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7551672458648682,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7551672458648682,
+        "authentic": 0.24483269453048706
+      },
+      "filename": "000000093437.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7540057897567749,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7540057897567749,
+        "authentic": 0.24599415063858032
+      },
+      "filename": "000000094157.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7165160179138184,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7165160179138184,
+        "authentic": 0.28348398208618164
+      },
+      "filename": "000000095155.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5476335883140564,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4523664116859436,
+        "authentic": 0.5476335883140564
+      },
+      "filename": "000000096427.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7498847246170044,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7498847246170044,
+        "authentic": 0.25011521577835083
+      },
+      "filename": "000000096960.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5166159868240356,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.48338407278060913,
+        "authentic": 0.5166159868240356
+      },
+      "filename": "000000098520.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8566972613334656,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8566972613334656,
+        "authentic": 0.1433028131723404
+      },
+      "filename": "000000099053.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5047674179077148,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5047674179077148,
+        "authentic": 0.49523255228996277
+      },
+      "filename": "000000101780.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8108270764350891,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8108270764350891,
+        "authentic": 0.1891728639602661
+      },
+      "filename": "000000101884.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.535101056098938,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.535101056098938,
+        "authentic": 0.4648989737033844
+      },
+      "filename": "000000103548.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8655930757522583,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.13440686464309692,
+        "authentic": 0.8655930757522583
+      },
+      "filename": "000000112626.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6382147669792175,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6382147669792175,
+        "authentic": 0.36178529262542725
+      },
+      "filename": "000000112798.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5424799919128418,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5424799919128418,
+        "authentic": 0.4575200080871582
+      },
+      "filename": "000000113354.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6133425831794739,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3866574168205261,
+        "authentic": 0.6133425831794739
+      },
+      "filename": "000000114871.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6473548412322998,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3526450991630554,
+        "authentic": 0.6473548412322998
+      },
+      "filename": "000000117425.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7426542043685913,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7426542043685913,
+        "authentic": 0.25734585523605347
+      },
+      "filename": "000000118405.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7421287298202515,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2578712999820709,
+        "authentic": 0.7421287298202515
+      },
+      "filename": "000000119038.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9395624399185181,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9395624399185181,
+        "authentic": 0.06043750420212746
+      },
+      "filename": "000000121417.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6864995360374451,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.31350046396255493,
+        "authentic": 0.6864995360374451
+      },
+      "filename": "000000121586.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7648323178291321,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2351677119731903,
+        "authentic": 0.7648323178291321
+      },
+      "filename": "000000122046.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7912237048149109,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7912237048149109,
+        "authentic": 0.2087763398885727
+      },
+      "filename": "000000125072.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6333596706390381,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6333596706390381,
+        "authentic": 0.3666403591632843
+      },
+      "filename": "000000127955.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7590315937995911,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7590315937995911,
+        "authentic": 0.24096834659576416
+      },
+      "filename": "000000128476.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6487886905670166,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3512113094329834,
+        "authentic": 0.6487886905670166
+      },
+      "filename": "000000131273.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5679842829704285,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.43201565742492676,
+        "authentic": 0.5679842829704285
+      },
+      "filename": "000000132116.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8402312994003296,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8402312994003296,
+        "authentic": 0.1597687155008316
+      },
+      "filename": "000000132408.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8950395584106445,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8950395584106445,
+        "authentic": 0.10496044903993607
+      },
+      "filename": "000000133645.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5829097628593445,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5829097628593445,
+        "authentic": 0.4170902669429779
+      },
+      "filename": "000000134034.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5959292054176331,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5959292054176331,
+        "authentic": 0.40407082438468933
+      },
+      "filename": "000000134689.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6129846572875977,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.38701537251472473,
+        "authentic": 0.6129846572875977
+      },
+      "filename": "000000137106.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7269382476806641,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.27306172251701355,
+        "authentic": 0.7269382476806641
+      },
+      "filename": "000000137246.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7468683123588562,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2531317472457886,
+        "authentic": 0.7468683123588562
+      },
+      "filename": "000000137950.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5099008083343506,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5099008083343506,
+        "authentic": 0.4900991916656494
+      },
+      "filename": "000000139099.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5243917107582092,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.47560834884643555,
+        "authentic": 0.5243917107582092
+      },
+      "filename": "000000139872.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7266756296157837,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7266756296157837,
+        "authentic": 0.2733243703842163
+      },
+      "filename": "000000140420.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5776368975639343,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5776368975639343,
+        "authentic": 0.42236313223838806
+      },
+      "filename": "000000142585.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6326798796653748,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6326798796653748,
+        "authentic": 0.36732006072998047
+      },
+      "filename": "000000143068.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6644400954246521,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6644400954246521,
+        "authentic": 0.3355599045753479
+      },
+      "filename": "000000143931.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5229400992393494,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5229400992393494,
+        "authentic": 0.47705987095832825
+      },
+      "filename": "000000143998.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8970239162445068,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8970239162445068,
+        "authentic": 0.10297607630491257
+      },
+      "filename": "000000145591.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9382836818695068,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9382836818695068,
+        "authentic": 0.061716314405202866
+      },
+      "filename": "000000146825.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5334023237228394,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5334023237228394,
+        "authentic": 0.46659767627716064
+      },
+      "filename": "000000147223.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6781787276268005,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.32182127237319946,
+        "authentic": 0.6781787276268005
+      },
+      "filename": "000000147415.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7140686511993408,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7140686511993408,
+        "authentic": 0.2859313488006592
+      },
+      "filename": "000000147498.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.681454062461853,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.31854596734046936,
+        "authentic": 0.681454062461853
+      },
+      "filename": "000000149568.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6676285266876221,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.33237147331237793,
+        "authentic": 0.6676285266876221
+      },
+      "filename": "000000150649.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6821279525756836,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3178720772266388,
+        "authentic": 0.6821279525756836
+      },
+      "filename": "000000151938.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6871839165687561,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6871839165687561,
+        "authentic": 0.3128160536289215
+      },
+      "filename": "000000152465.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5444537401199341,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5444537401199341,
+        "authentic": 0.4555462598800659
+      },
+      "filename": "000000153011.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7451202273368835,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.25487980246543884,
+        "authentic": 0.7451202273368835
+      },
+      "filename": "000000156372.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.765263557434082,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.765263557434082,
+        "authentic": 0.23473647236824036
+      },
+      "filename": "000000157138.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5939564108848572,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5939564108848572,
+        "authentic": 0.40604355931282043
+      },
+      "filename": "000000157928.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5753912925720215,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.42460867762565613,
+        "authentic": 0.5753912925720215
+      },
+      "filename": "000000160666.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5543659329414368,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5543659329414368,
+        "authentic": 0.44563397765159607
+      },
+      "filename": "000000161642.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8856248259544373,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8856248259544373,
+        "authentic": 0.11437524110078812
+      },
+      "filename": "000000161820.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9495534896850586,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9495534896850586,
+        "authentic": 0.05044649541378021
+      },
+      "filename": "000000163117.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5210103988647461,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5210103988647461,
+        "authentic": 0.4789896011352539
+      },
+      "filename": "000000163640.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7937658429145813,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.20623420178890228,
+        "authentic": 0.7937658429145813
+      },
+      "filename": "000000164115.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9367127418518066,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9367127418518066,
+        "authentic": 0.06328727304935455
+      },
+      "filename": "000000164363.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5600952506065369,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4399048089981079,
+        "authentic": 0.5600952506065369
+      },
+      "filename": "000000164602.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.630596399307251,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.630596399307251,
+        "authentic": 0.369403600692749
+      },
+      "filename": "000000164969.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.716098964214325,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.716098964214325,
+        "authentic": 0.28390100598335266
+      },
+      "filename": "000000167128.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5424136519432068,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5424136519432068,
+        "authentic": 0.4575863182544708
+      },
+      "filename": "000000168458.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6098974943161011,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3901025652885437,
+        "authentic": 0.6098974943161011
+      },
+      "filename": "000000170474.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6698177456855774,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6698177456855774,
+        "authentic": 0.3301822543144226
+      },
+      "filename": "000000171190.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8080823421478271,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8080823421478271,
+        "authentic": 0.19191771745681763
+      },
+      "filename": "000000173057.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.724690318107605,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.724690318107605,
+        "authentic": 0.27530962228775024
+      },
+      "filename": "000000173830.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7148570418357849,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7148570418357849,
+        "authentic": 0.2851429581642151
+      },
+      "filename": "000000174004.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5896283984184265,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4103716313838959,
+        "authentic": 0.5896283984184265
+      },
+      "filename": "000000174231.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6518446207046509,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6518446207046509,
+        "authentic": 0.34815534949302673
+      },
+      "filename": "000000174482.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5977725386619568,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5977725386619568,
+        "authentic": 0.4022274315357208
+      },
+      "filename": "000000176037.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5951233506202698,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5951233506202698,
+        "authentic": 0.40487655997276306
+      },
+      "filename": "000000176446.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7977247834205627,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7977247834205627,
+        "authentic": 0.20227521657943726
+      },
+      "filename": "000000176701.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8022208213806152,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8022208213806152,
+        "authentic": 0.19777914881706238
+      },
+      "filename": "000000177065.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6464093327522278,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6464093327522278,
+        "authentic": 0.35359060764312744
+      },
+      "filename": "000000177893.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6504826545715332,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3495173454284668,
+        "authentic": 0.6504826545715332
+      },
+      "filename": "000000180101.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5092377066612244,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.49076226353645325,
+        "authentic": 0.5092377066612244
+      },
+      "filename": "000000182155.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7293890714645386,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7293890714645386,
+        "authentic": 0.2706109583377838
+      },
+      "filename": "000000182441.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6642611026763916,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6642611026763916,
+        "authentic": 0.3357388973236084
+      },
+      "filename": "000000183709.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7419010400772095,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7419010400772095,
+        "authentic": 0.2580989897251129
+      },
+      "filename": "000000184400.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.698649525642395,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.698649525642395,
+        "authentic": 0.30135050415992737
+      },
+      "filename": "000000184791.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.988614559173584,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.988614559173584,
+        "authentic": 0.011385450139641762
+      },
+      "filename": "000000184978.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5097271203994751,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5097271203994751,
+        "authentic": 0.4902729094028473
+      },
+      "filename": "000000185890.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7938318848609924,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7938318848609924,
+        "authentic": 0.20616810023784637
+      },
+      "filename": "000000186296.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6226081848144531,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3773917853832245,
+        "authentic": 0.6226081848144531
+      },
+      "filename": "000000187585.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6982160210609436,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6982160210609436,
+        "authentic": 0.3017840087413788
+      },
+      "filename": "000000188296.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.522712767124176,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.47728729248046875,
+        "authentic": 0.522712767124176
+      },
+      "filename": "000000189451.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7806335091590881,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7806335091590881,
+        "authentic": 0.21936652064323425
+      },
+      "filename": "000000190007.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5514113903045654,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5514113903045654,
+        "authentic": 0.4485885798931122
+      },
+      "filename": "000000190307.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7732361555099487,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7732361555099487,
+        "authentic": 0.22676382958889008
+      },
+      "filename": "000000191471.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8534088730812073,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8534088730812073,
+        "authentic": 0.14659109711647034
+      },
+      "filename": "000000191614.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5407545566558838,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.45924535393714905,
+        "authentic": 0.5407545566558838
+      },
+      "filename": "000000193926.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8202256560325623,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.17977426946163177,
+        "authentic": 0.8202256560325623
+      },
+      "filename": "000000195165.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5911633372306824,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5911633372306824,
+        "authentic": 0.40883660316467285
+      },
+      "filename": "000000195918.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7601678967475891,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7601678967475891,
+        "authentic": 0.23983202874660492
+      },
+      "filename": "000000198489.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6417688131332397,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6417688131332397,
+        "authentic": 0.35823118686676025
+      },
+      "filename": "000000198510.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8109948039054871,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8109948039054871,
+        "authentic": 0.18900522589683533
+      },
+      "filename": "000000200152.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7292159199714661,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7292159199714661,
+        "authentic": 0.27078408002853394
+      },
+      "filename": "000000200162.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.805549681186676,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.805549681186676,
+        "authentic": 0.1944502890110016
+      },
+      "filename": "000000201676.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7562341094017029,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7562341094017029,
+        "authentic": 0.24376586079597473
+      },
+      "filename": "000000205647.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5563069581985474,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4436931014060974,
+        "authentic": 0.5563069581985474
+      },
+      "filename": "000000208901.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6914913058280945,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6914913058280945,
+        "authentic": 0.3085087239742279
+      },
+      "filename": "000000209613.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5926285982131958,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5926285982131958,
+        "authentic": 0.4073713719844818
+      },
+      "filename": "000000212166.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8674430251121521,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8674430251121521,
+        "authentic": 0.13255690038204193
+      },
+      "filename": "000000212895.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8035199046134949,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8035199046134949,
+        "authentic": 0.19648009538650513
+      },
+      "filename": "000000213445.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6774882078170776,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6774882078170776,
+        "authentic": 0.32251182198524475
+      },
+      "filename": "000000214205.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6750927567481995,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.32490721344947815,
+        "authentic": 0.6750927567481995
+      },
+      "filename": "000000215644.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5818400382995605,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5818400382995605,
+        "authentic": 0.41815999150276184
+      },
+      "filename": "000000217872.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8362971544265747,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.1637028455734253,
+        "authentic": 0.8362971544265747
+      },
+      "filename": "000000218249.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6587273478507996,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6587273478507996,
+        "authentic": 0.3412726819515228
+      },
+      "filename": "000000218997.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9447020292282104,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9447020292282104,
+        "authentic": 0.05529794469475746
+      },
+      "filename": "000000219485.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7693578004837036,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7693578004837036,
+        "authentic": 0.2306421995162964
+      },
+      "filename": "000000221754.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6267710328102112,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6267710328102112,
+        "authentic": 0.3732289969921112
+      },
+      "filename": "000000222455.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5441487431526184,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5441487431526184,
+        "authentic": 0.45585131645202637
+      },
+      "filename": "000000225532.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7944381833076477,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7944381833076477,
+        "authentic": 0.2055618017911911
+      },
+      "filename": "000000225946.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6046751141548157,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6046751141548157,
+        "authentic": 0.39532485604286194
+      },
+      "filename": "000000226147.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9755345582962036,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9755345582962036,
+        "authentic": 0.02446538768708706
+      },
+      "filename": "000000226408.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5534436106681824,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4465563893318176,
+        "authentic": 0.5534436106681824
+      },
+      "filename": "000000226903.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7813587188720703,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7813587188720703,
+        "authentic": 0.21864120662212372
+      },
+      "filename": "000000227985.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8578090071678162,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.14219099283218384,
+        "authentic": 0.8578090071678162
+      },
+      "filename": "000000228144.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5480139851570129,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5480139851570129,
+        "authentic": 0.45198607444763184
+      },
+      "filename": "000000229601.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8183218836784363,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8183218836784363,
+        "authentic": 0.18167808651924133
+      },
+      "filename": "000000229753.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5337597131729126,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5337597131729126,
+        "authentic": 0.4662403166294098
+      },
+      "filename": "000000231237.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5127876400947571,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4872123897075653,
+        "authentic": 0.5127876400947571
+      },
+      "filename": "000000231527.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7028691172599792,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.29713091254234314,
+        "authentic": 0.7028691172599792
+      },
+      "filename": "000000232348.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5513458251953125,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5513458251953125,
+        "authentic": 0.4486541748046875
+      },
+      "filename": "000000232692.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6476908326148987,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6476908326148987,
+        "authentic": 0.3523091971874237
+      },
+      "filename": "000000233771.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5085830092430115,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5085830092430115,
+        "authentic": 0.49141696095466614
+      },
+      "filename": "000000234526.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7339950799942017,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7339950799942017,
+        "authentic": 0.26600492000579834
+      },
+      "filename": "000000235784.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7057149410247803,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7057149410247803,
+        "authentic": 0.29428502917289734
+      },
+      "filename": "000000236308.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6170201897621155,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6170201897621155,
+        "authentic": 0.38297975063323975
+      },
+      "filename": "000000236845.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8842039108276367,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.1157960295677185,
+        "authentic": 0.8842039108276367
+      },
+      "filename": "000000240250.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8463248610496521,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8463248610496521,
+        "authentic": 0.15367506444454193
+      },
+      "filename": "000000240767.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5397563576698303,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5397563576698303,
+        "authentic": 0.4602436125278473
+      },
+      "filename": "000000242678.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8137140870094299,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.18628591299057007,
+        "authentic": 0.8137140870094299
+      },
+      "filename": "000000243204.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7290085554122925,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.27099141478538513,
+        "authentic": 0.7290085554122925
+      },
+      "filename": "000000243626.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7550461292266846,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7550461292266846,
+        "authentic": 0.24495384097099304
+      },
+      "filename": "000000244411.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7539930939674377,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7539930939674377,
+        "authentic": 0.24600690603256226
+      },
+      "filename": "000000245513.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.539326012134552,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.539326012134552,
+        "authentic": 0.4606740176677704
+      },
+      "filename": "000000246454.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.773441731929779,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.22655834257602692,
+        "authentic": 0.773441731929779
+      },
+      "filename": "000000246968.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7998404502868652,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7998404502868652,
+        "authentic": 0.20015956461429596
+      },
+      "filename": "000000248631.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7049561738967896,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7049561738967896,
+        "authentic": 0.29504379630088806
+      },
+      "filename": "000000248810.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5700547695159912,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5700547695159912,
+        "authentic": 0.429945170879364
+      },
+      "filename": "000000249025.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6731823682785034,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3268176317214966,
+        "authentic": 0.6731823682785034
+      },
+      "filename": "000000251824.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7592641115188599,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.24073584377765656,
+        "authentic": 0.7592641115188599
+      },
+      "filename": "000000253433.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5864678621292114,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4135320782661438,
+        "authentic": 0.5864678621292114
+      },
+      "filename": "000000255912.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7937983274459839,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2062016874551773,
+        "authentic": 0.7937983274459839
+      },
+      "filename": "000000256192.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5075477361679077,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.49245232343673706,
+        "authentic": 0.5075477361679077
+      },
+      "filename": "000000256916.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5173512101173401,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5173512101173401,
+        "authentic": 0.48264873027801514
+      },
+      "filename": "000000257478.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5636929273605347,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5636929273605347,
+        "authentic": 0.4363071024417877
+      },
+      "filename": "000000259690.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5556541085243225,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4443458318710327,
+        "authentic": 0.5556541085243225
+      },
+      "filename": "000000260925.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6293012499809265,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6293012499809265,
+        "authentic": 0.3706987798213959
+      },
+      "filename": "000000261061.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6419071555137634,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6419071555137634,
+        "authentic": 0.3580928146839142
+      },
+      "filename": "000000262487.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8943066596984863,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8943066596984863,
+        "authentic": 0.10569331049919128
+      },
+      "filename": "000000262587.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8401793837547302,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.15982067584991455,
+        "authentic": 0.8401793837547302
+      },
+      "filename": "000000263068.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.69861900806427,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.69861900806427,
+        "authentic": 0.3013809621334076
+      },
+      "filename": "000000266768.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7430909276008606,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7430909276008606,
+        "authentic": 0.256909042596817
+      },
+      "filename": "000000268000.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.629414439201355,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.629414439201355,
+        "authentic": 0.370585560798645
+      },
+      "filename": "000000268996.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7673217058181763,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7673217058181763,
+        "authentic": 0.23267826437950134
+      },
+      "filename": "000000270677.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8255497813224792,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8255497813224792,
+        "authentic": 0.17445017397403717
+      },
+      "filename": "000000270705.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5878399014472961,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.41216012835502625,
+        "authentic": 0.5878399014472961
+      },
+      "filename": "000000272049.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7456473112106323,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.25435277819633484,
+        "authentic": 0.7456473112106323
+      },
+      "filename": "000000272136.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.648127555847168,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.648127555847168,
+        "authentic": 0.35187244415283203
+      },
+      "filename": "000000272148.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8551971316337585,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8551971316337585,
+        "authentic": 0.14480289816856384
+      },
+      "filename": "000000273493.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5065316557884216,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5065316557884216,
+        "authentic": 0.49346834421157837
+      },
+      "filename": "000000279887.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8288645148277283,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.17113544046878815,
+        "authentic": 0.8288645148277283
+      },
+      "filename": "000000280891.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.895739734172821,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.10426022112369537,
+        "authentic": 0.895739734172821
+      },
+      "filename": "000000280918.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.842160701751709,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.842160701751709,
+        "authentic": 0.15783922374248505
+      },
+      "filename": "000000281447.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7174522280693054,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7174522280693054,
+        "authentic": 0.2825477421283722
+      },
+      "filename": "000000284445.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8533250093460083,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8533250093460083,
+        "authentic": 0.1466750055551529
+      },
+      "filename": "000000286422.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.75537109375,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2446289360523224,
+        "authentic": 0.75537109375
+      },
+      "filename": "000000287545.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5634930729866028,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5634930729866028,
+        "authentic": 0.4365069270133972
+      },
+      "filename": "000000288584.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6695432066917419,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6695432066917419,
+        "authentic": 0.3304567337036133
+      },
+      "filename": "000000289222.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5872289538383484,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5872289538383484,
+        "authentic": 0.4127710461616516
+      },
+      "filename": "000000289659.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9113963842391968,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9113963842391968,
+        "authentic": 0.08860359340906143
+      },
+      "filename": "000000290293.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5168716311454773,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5168716311454773,
+        "authentic": 0.4831283688545227
+      },
+      "filename": "000000291664.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6015915274620056,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3984084725379944,
+        "authentic": 0.6015915274620056
+      },
+      "filename": "000000292997.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.572017252445221,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.42798274755477905,
+        "authentic": 0.572017252445221
+      },
+      "filename": "000000293300.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7888911962509155,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7888911962509155,
+        "authentic": 0.21110886335372925
+      },
+      "filename": "000000294163.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7917435765266418,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.20825639367103577,
+        "authentic": 0.7917435765266418
+      },
+      "filename": "000000294855.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5538613200187683,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5538613200187683,
+        "authentic": 0.4461386799812317
+      },
+      "filename": "000000295420.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8522326946258545,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8522326946258545,
+        "authentic": 0.1477673053741455
+      },
+      "filename": "000000297595.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6359904408454895,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6359904408454895,
+        "authentic": 0.3640095293521881
+      },
+      "filename": "000000300155.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6249185800552368,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.37508144974708557,
+        "authentic": 0.6249185800552368
+      },
+      "filename": "000000301981.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5500578284263611,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5500578284263611,
+        "authentic": 0.4499421715736389
+      },
+      "filename": "000000302107.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7878303527832031,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7878303527832031,
+        "authentic": 0.21216963231563568
+      },
+      "filename": "000000303908.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7799513339996338,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.220048725605011,
+        "authentic": 0.7799513339996338
+      },
+      "filename": "000000304404.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5710525512695312,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.42894741892814636,
+        "authentic": 0.5710525512695312
+      },
+      "filename": "000000307145.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5381810069084167,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.46181899309158325,
+        "authentic": 0.5381810069084167
+      },
+      "filename": "000000307172.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6372231245040894,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6372231245040894,
+        "authentic": 0.36277684569358826
+      },
+      "filename": "000000308430.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6799464225769043,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3200535178184509,
+        "authentic": 0.6799464225769043
+      },
+      "filename": "000000308587.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7772351503372192,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7772351503372192,
+        "authentic": 0.22276484966278076
+      },
+      "filename": "000000309938.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6247672438621521,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6247672438621521,
+        "authentic": 0.3752327561378479
+      },
+      "filename": "000000309964.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7465973496437073,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7465973496437073,
+        "authentic": 0.25340262055397034
+      },
+      "filename": "000000311909.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7546723484992981,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7546723484992981,
+        "authentic": 0.2453276365995407
+      },
+      "filename": "000000312237.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5071231722831726,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5071231722831726,
+        "authentic": 0.492876797914505
+      },
+      "filename": "000000312421.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8225488066673279,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8225488066673279,
+        "authentic": 0.17745113372802734
+      },
+      "filename": "000000312552.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6109220385551453,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6109220385551453,
+        "authentic": 0.38907793164253235
+      },
+      "filename": "000000314914.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7908093929290771,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.20919057726860046,
+        "authentic": 0.7908093929290771
+      },
+      "filename": "000000319100.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.807529091835022,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.807529091835022,
+        "authentic": 0.19247092306613922
+      },
+      "filename": "000000319617.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5238561034202576,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.47614389657974243,
+        "authentic": 0.5238561034202576
+      },
+      "filename": "000000320664.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5086681842803955,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5086681842803955,
+        "authentic": 0.4913318157196045
+      },
+      "filename": "000000321333.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8320801854133606,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.16791978478431702,
+        "authentic": 0.8320801854133606
+      },
+      "filename": "000000322352.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5337299108505249,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.46627017855644226,
+        "authentic": 0.5337299108505249
+      },
+      "filename": "000000322574.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5463230609893799,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4536769688129425,
+        "authentic": 0.5463230609893799
+      },
+      "filename": "000000322829.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5256754159927368,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5256754159927368,
+        "authentic": 0.4743245840072632
+      },
+      "filename": "000000322844.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5477369427680969,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4522630274295807,
+        "authentic": 0.5477369427680969
+      },
+      "filename": "000000322959.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8261672258377075,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8261672258377075,
+        "authentic": 0.17383277416229248
+      },
+      "filename": "000000323799.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7362133264541626,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2637867033481598,
+        "authentic": 0.7362133264541626
+      },
+      "filename": "000000324818.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6512653827667236,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.34873467683792114,
+        "authentic": 0.6512653827667236
+      },
+      "filename": "000000327605.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6000852584838867,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6000852584838867,
+        "authentic": 0.3999147415161133
+      },
+      "filename": "000000330396.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7176607847213745,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7176607847213745,
+        "authentic": 0.2823391258716583
+      },
+      "filename": "000000330790.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7196038961410522,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7196038961410522,
+        "authentic": 0.28039610385894775
+      },
+      "filename": "000000332455.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9668768644332886,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9668768644332886,
+        "authentic": 0.03312314674258232
+      },
+      "filename": "000000332570.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7724865674972534,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7724865674972534,
+        "authentic": 0.22751344740390778
+      },
+      "filename": "000000334977.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8883056640625,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8883056640625,
+        "authentic": 0.11169435828924179
+      },
+      "filename": "000000335177.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7767181992530823,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7767181992530823,
+        "authentic": 0.2232818305492401
+      },
+      "filename": "000000335328.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7767508625984192,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.22324912250041962,
+        "authentic": 0.7767508625984192
+      },
+      "filename": "000000335658.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6229438781738281,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6229438781738281,
+        "authentic": 0.3770560920238495
+      },
+      "filename": "000000338428.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6601296663284302,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6601296663284302,
+        "authentic": 0.33987030386924744
+      },
+      "filename": "000000338560.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5678912401199341,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4321087598800659,
+        "authentic": 0.5678912401199341
+      },
+      "filename": "000000338624.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5860422849655151,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5860422849655151,
+        "authentic": 0.41395771503448486
+      },
+      "filename": "000000338625.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6448941826820374,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.35510578751564026,
+        "authentic": 0.6448941826820374
+      },
+      "filename": "000000338905.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9652988314628601,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9652988314628601,
+        "authentic": 0.0347011461853981
+      },
+      "filename": "000000339870.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7743147015571594,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7743147015571594,
+        "authentic": 0.22568534314632416
+      },
+      "filename": "000000341094.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8234174251556396,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8234174251556396,
+        "authentic": 0.17658255994319916
+      },
+      "filename": "000000344888.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6824409365653992,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6824409365653992,
+        "authentic": 0.31755897402763367
+      },
+      "filename": "000000346638.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.637442946434021,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.637442946434021,
+        "authentic": 0.362557053565979
+      },
+      "filename": "000000346905.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6613048315048218,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6613048315048218,
+        "authentic": 0.338695228099823
+      },
+      "filename": "000000346968.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7460160851478577,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7460160851478577,
+        "authentic": 0.25398382544517517
+      },
+      "filename": "000000347265.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8621684908866882,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.13783152401447296,
+        "authentic": 0.8621684908866882
+      },
+      "filename": "000000348012.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5174162983894348,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.482583612203598,
+        "authentic": 0.5174162983894348
+      },
+      "filename": "000000349594.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7535325288772583,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7535325288772583,
+        "authentic": 0.2464675009250641
+      },
+      "filename": "000000350003.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7264824509620667,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7264824509620667,
+        "authentic": 0.27351751923561096
+      },
+      "filename": "000000351530.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.573838472366333,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.426161527633667,
+        "authentic": 0.573838472366333
+      },
+      "filename": "000000356248.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6913266181945801,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6913266181945801,
+        "authentic": 0.3086733818054199
+      },
+      "filename": "000000356498.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6103649735450745,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.38963499665260315,
+        "authentic": 0.6103649735450745
+      },
+      "filename": "000000357081.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6688613891601562,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6688613891601562,
+        "authentic": 0.33113861083984375
+      },
+      "filename": "000000357903.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5831468105316162,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4168532192707062,
+        "authentic": 0.5831468105316162
+      },
+      "filename": "000000360661.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8249086141586304,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.17509141564369202,
+        "authentic": 0.8249086141586304
+      },
+      "filename": "000000367569.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6200446486473083,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.37995538115501404,
+        "authentic": 0.6200446486473083
+      },
+      "filename": "000000370818.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5124694108963013,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5124694108963013,
+        "authentic": 0.4875306189060211
+      },
+      "filename": "000000371749.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5325974822044373,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.46740251779556274,
+        "authentic": 0.5325974822044373
+      },
+      "filename": "000000376307.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6586931347846985,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6586931347846985,
+        "authentic": 0.3413068652153015
+      },
+      "filename": "000000379476.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5197821855545044,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4802177846431732,
+        "authentic": 0.5197821855545044
+      },
+      "filename": "000000381360.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7525811195373535,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7525811195373535,
+        "authentic": 0.24741891026496887
+      },
+      "filename": "000000382088.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6420994997024536,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6420994997024536,
+        "authentic": 0.3579005002975464
+      },
+      "filename": "000000382734.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5638158321380615,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.43618419766426086,
+        "authentic": 0.5638158321380615
+      },
+      "filename": "000000383384.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5070738792419434,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.49292615056037903,
+        "authentic": 0.5070738792419434
+      },
+      "filename": "000000383838.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7428974509239197,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7428974509239197,
+        "authentic": 0.25710251927375793
+      },
+      "filename": "000000384850.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8581402897834778,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.14185971021652222,
+        "authentic": 0.8581402897834778
+      },
+      "filename": "000000386457.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6095962524414062,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6095962524414062,
+        "authentic": 0.39040377736091614
+      },
+      "filename": "000000387383.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5239415168762207,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4760584235191345,
+        "authentic": 0.5239415168762207
+      },
+      "filename": "000000389109.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8931252360343933,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8931252360343933,
+        "authentic": 0.1068747416138649
+      },
+      "filename": "000000389197.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7108437418937683,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7108437418937683,
+        "authentic": 0.2891562581062317
+      },
+      "filename": "000000389451.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.670028805732727,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.670028805732727,
+        "authentic": 0.32997122406959534
+      },
+      "filename": "000000391648.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7362862825393677,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7362862825393677,
+        "authentic": 0.2637137472629547
+      },
+      "filename": "000000392722.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6015416979789734,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6015416979789734,
+        "authentic": 0.3984582722187042
+      },
+      "filename": "000000392933.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7140775918960571,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7140775918960571,
+        "authentic": 0.28592240810394287
+      },
+      "filename": "000000393056.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6548284292221069,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6548284292221069,
+        "authentic": 0.34517160058021545
+      },
+      "filename": "000000396568.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6254419684410095,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6254419684410095,
+        "authentic": 0.3745579719543457
+      },
+      "filename": "000000396903.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.531517744064331,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.531517744064331,
+        "authentic": 0.46848219633102417
+      },
+      "filename": "000000400044.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5307723879814148,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5307723879814148,
+        "authentic": 0.46922755241394043
+      },
+      "filename": "000000401446.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.505113422870636,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.505113422870636,
+        "authentic": 0.494886577129364
+      },
+      "filename": "000000402096.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5629804730415344,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.43701958656311035,
+        "authentic": 0.5629804730415344
+      },
+      "filename": "000000402615.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5508880615234375,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5508880615234375,
+        "authentic": 0.4491119980812073
+      },
+      "filename": "000000403584.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5337932705879211,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.46620675921440125,
+        "authentic": 0.5337932705879211
+      },
+      "filename": "000000404191.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6122291684150696,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3877708315849304,
+        "authentic": 0.6122291684150696
+      },
+      "filename": "000000405205.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8201477527618408,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8201477527618408,
+        "authentic": 0.17985230684280396
+      },
+      "filename": "000000405279.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5962199568748474,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5962199568748474,
+        "authentic": 0.4037800431251526
+      },
+      "filename": "000000405691.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6009067893028259,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.39909324049949646,
+        "authentic": 0.6009067893028259
+      },
+      "filename": "000000406611.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6596115827560425,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.34038838744163513,
+        "authentic": 0.6596115827560425
+      },
+      "filename": "000000412286.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6771851778030396,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6771851778030396,
+        "authentic": 0.3228147625923157
+      },
+      "filename": "000000413404.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6676614880561829,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6676614880561829,
+        "authentic": 0.33233848214149475
+      },
+      "filename": "000000413689.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5199158787727356,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5199158787727356,
+        "authentic": 0.4800841212272644
+      },
+      "filename": "000000414795.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6658784747123718,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6658784747123718,
+        "authentic": 0.3341214656829834
+      },
+      "filename": "000000415238.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6780361533164978,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6780361533164978,
+        "authentic": 0.3219638168811798
+      },
+      "filename": "000000415882.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5103673338890076,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5103673338890076,
+        "authentic": 0.48963260650634766
+      },
+      "filename": "000000415990.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.599234938621521,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.599234938621521,
+        "authentic": 0.400765061378479
+      },
+      "filename": "000000418959.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6424664258956909,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.35753366351127625,
+        "authentic": 0.6424664258956909
+      },
+      "filename": "000000421923.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6505498886108398,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.34945014119148254,
+        "authentic": 0.6505498886108398
+      },
+      "filename": "000000423617.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6778225302696228,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6778225302696228,
+        "authentic": 0.3221774697303772
+      },
+      "filename": "000000423944.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6336026787757874,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.36639735102653503,
+        "authentic": 0.6336026787757874
+      },
+      "filename": "000000425361.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5018984079360962,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5018984079360962,
+        "authentic": 0.4981015920639038
+      },
+      "filename": "000000426268.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9023445248603821,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9023445248603821,
+        "authentic": 0.09765541553497314
+      },
+      "filename": "000000427077.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7394381761550903,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.26056185364723206,
+        "authentic": 0.7394381761550903
+      },
+      "filename": "000000427256.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7711135149002075,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.22888650000095367,
+        "authentic": 0.7711135149002075
+      },
+      "filename": "000000427338.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6636070013046265,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6636070013046265,
+        "authentic": 0.33639299869537354
+      },
+      "filename": "000000427500.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.568261444568634,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.568261444568634,
+        "authentic": 0.4317385256290436
+      },
+      "filename": "000000428280.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6462226510047913,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.35377731919288635,
+        "authentic": 0.6462226510047913
+      },
+      "filename": "000000428562.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7544201612472534,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7544201612472534,
+        "authentic": 0.24557985365390778
+      },
+      "filename": "000000429623.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6678616404533386,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6678616404533386,
+        "authentic": 0.33213838934898376
+      },
+      "filename": "000000430048.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6035546660423279,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6035546660423279,
+        "authentic": 0.3964453637599945
+      },
+      "filename": "000000433980.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6745417714118958,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.32545822858810425,
+        "authentic": 0.6745417714118958
+      },
+      "filename": "000000434479.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8113325834274292,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8113325834274292,
+        "authentic": 0.188667431473732
+      },
+      "filename": "000000437110.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8567183017730713,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.1432817131280899,
+        "authentic": 0.8567183017730713
+      },
+      "filename": "000000438304.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5327931046485901,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4672069549560547,
+        "authentic": 0.5327931046485901
+      },
+      "filename": "000000439290.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6580705046653748,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6580705046653748,
+        "authentic": 0.3419294059276581
+      },
+      "filename": "000000441468.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7515833377838135,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.24841664731502533,
+        "authentic": 0.7515833377838135
+      },
+      "filename": "000000441586.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5920228958129883,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5920228958129883,
+        "authentic": 0.4079771041870117
+      },
+      "filename": "000000443303.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8496510982513428,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8496510982513428,
+        "authentic": 0.15034888684749603
+      },
+      "filename": "000000445365.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8495829701423645,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.1504170149564743,
+        "authentic": 0.8495829701423645
+      },
+      "filename": "000000447169.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.676948606967926,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3230513334274292,
+        "authentic": 0.676948606967926
+      },
+      "filename": "000000449312.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7130740880966187,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7130740880966187,
+        "authentic": 0.28692594170570374
+      },
+      "filename": "000000449579.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6226266026496887,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3773733675479889,
+        "authentic": 0.6226266026496887
+      },
+      "filename": "000000450559.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7008211612701416,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2991787791252136,
+        "authentic": 0.7008211612701416
+      },
+      "filename": "000000452784.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.574394702911377,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4256053864955902,
+        "authentic": 0.574394702911377
+      },
+      "filename": "000000453722.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7093218564987183,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7093218564987183,
+        "authentic": 0.29067811369895935
+      },
+      "filename": "000000454798.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8394767045974731,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8394767045974731,
+        "authentic": 0.16052331030368805
+      },
+      "filename": "000000455085.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7501828670501709,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2498171627521515,
+        "authentic": 0.7501828670501709
+      },
+      "filename": "000000455937.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.621388852596283,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.621388852596283,
+        "authentic": 0.37861108779907227
+      },
+      "filename": "000000456303.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5247649550437927,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.47523507475852966,
+        "authentic": 0.5247649550437927
+      },
+      "filename": "000000458410.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5067964196205139,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5067964196205139,
+        "authentic": 0.49320361018180847
+      },
+      "filename": "000000459153.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.788428008556366,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.788428008556366,
+        "authentic": 0.2115720510482788
+      },
+      "filename": "000000460229.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7089343070983887,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7089343070983887,
+        "authentic": 0.29106563329696655
+      },
+      "filename": "000000460347.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6927025318145752,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6927025318145752,
+        "authentic": 0.3072975277900696
+      },
+      "filename": "000000462371.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5584402084350586,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4415597915649414,
+        "authentic": 0.5584402084350586
+      },
+      "filename": "000000462576.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8170949220657349,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.18290501832962036,
+        "authentic": 0.8170949220657349
+      },
+      "filename": "000000463527.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6888253688812256,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6888253688812256,
+        "authentic": 0.31117454171180725
+      },
+      "filename": "000000464689.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5380984544754028,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.46190157532691956,
+        "authentic": 0.5380984544754028
+      },
+      "filename": "000000466085.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5631925463676453,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5631925463676453,
+        "authentic": 0.43680742383003235
+      },
+      "filename": "000000467176.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5710087418556213,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4289912283420563,
+        "authentic": 0.5710087418556213
+      },
+      "filename": "000000468233.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8318732976913452,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8318732976913452,
+        "authentic": 0.1681266874074936
+      },
+      "filename": "000000469246.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5012001395225525,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5012001395225525,
+        "authentic": 0.4987998306751251
+      },
+      "filename": "000000474021.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.538209080696106,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.538209080696106,
+        "authentic": 0.46179091930389404
+      },
+      "filename": "000000474078.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7366193532943726,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7366193532943726,
+        "authentic": 0.26338058710098267
+      },
+      "filename": "000000474452.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7139816880226135,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.2860182523727417,
+        "authentic": 0.7139816880226135
+      },
+      "filename": "000000475064.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5853716135025024,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.41462838649749756,
+        "authentic": 0.5853716135025024
+      },
+      "filename": "000000479732.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5984252095222473,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4015747904777527,
+        "authentic": 0.5984252095222473
+      },
+      "filename": "000000480936.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6109470725059509,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6109470725059509,
+        "authentic": 0.38905295729637146
+      },
+      "filename": "000000481567.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9322220087051392,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9322220087051392,
+        "authentic": 0.06777796894311905
+      },
+      "filename": "000000482487.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7222918272018433,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7222918272018433,
+        "authentic": 0.27770817279815674
+      },
+      "filename": "000000484029.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6204466223716736,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6204466223716736,
+        "authentic": 0.3795534074306488
+      },
+      "filename": "000000484893.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6162819266319275,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6162819266319275,
+        "authentic": 0.3837180435657501
+      },
+      "filename": "000000484978.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5457246899604797,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5457246899604797,
+        "authentic": 0.4542752504348755
+      },
+      "filename": "000000485480.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6545791625976562,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6545791625976562,
+        "authentic": 0.34542083740234375
+      },
+      "filename": "000000486046.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6649549007415771,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3350451588630676,
+        "authentic": 0.6649549007415771
+      },
+      "filename": "000000486104.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8391689658164978,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8391689658164978,
+        "authentic": 0.16083109378814697
+      },
+      "filename": "000000486438.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7098854184150696,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7098854184150696,
+        "authentic": 0.2901146411895752
+      },
+      "filename": "000000490515.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8198338747024536,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8198338747024536,
+        "authentic": 0.18016614019870758
+      },
+      "filename": "000000492362.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6769580245018005,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6769580245018005,
+        "authentic": 0.32304200530052185
+      },
+      "filename": "000000493442.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6103306412696838,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6103306412696838,
+        "authentic": 0.38966935873031616
+      },
+      "filename": "000000493799.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6957269906997681,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.30427297949790955,
+        "authentic": 0.6957269906997681
+      },
+      "filename": "000000493905.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5996923446655273,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5996923446655273,
+        "authentic": 0.40030762553215027
+      },
+      "filename": "000000495054.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7420130968093872,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7420130968093872,
+        "authentic": 0.2579869329929352
+      },
+      "filename": "000000499266.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5058578252792358,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5058578252792358,
+        "authentic": 0.49414217472076416
+      },
+      "filename": "000000499768.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6107273697853088,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6107273697853088,
+        "authentic": 0.38927263021469116
+      },
+      "filename": "000000500477.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7786498069763184,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.22135011851787567,
+        "authentic": 0.7786498069763184
+      },
+      "filename": "000000501523.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6176064610481262,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6176064610481262,
+        "authentic": 0.3823935389518738
+      },
+      "filename": "000000504580.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9336605072021484,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9336605072021484,
+        "authentic": 0.06633951514959335
+      },
+      "filename": "000000504711.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7353575229644775,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7353575229644775,
+        "authentic": 0.2646424472332001
+      },
+      "filename": "000000505565.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6019879579544067,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6019879579544067,
+        "authentic": 0.3980120122432709
+      },
+      "filename": "000000506178.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8026818633079529,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8026818633079529,
+        "authentic": 0.1973181515932083
+      },
+      "filename": "000000508602.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6433461308479309,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6433461308479309,
+        "authentic": 0.3566538691520691
+      },
+      "filename": "000000509131.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7461020946502686,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7461020946502686,
+        "authentic": 0.25389790534973145
+      },
+      "filename": "000000509258.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6881433129310608,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6881433129310608,
+        "authentic": 0.3118566870689392
+      },
+      "filename": "000000510095.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6736279726028442,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6736279726028442,
+        "authentic": 0.32637205719947815
+      },
+      "filename": "000000512564.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7128148674964905,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7128148674964905,
+        "authentic": 0.2871851623058319
+      },
+      "filename": "000000514586.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5413534045219421,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5413534045219421,
+        "authentic": 0.45864662528038025
+      },
+      "filename": "000000516173.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6521188616752625,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6521188616752625,
+        "authentic": 0.34788113832473755
+      },
+      "filename": "000000516318.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5649937391281128,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5649937391281128,
+        "authentic": 0.4350062608718872
+      },
+      "filename": "000000518213.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.9068669080734253,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.09313309192657471,
+        "authentic": 0.9068669080734253
+      },
+      "filename": "000000518326.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8503609299659729,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8503609299659729,
+        "authentic": 0.1496390849351883
+      },
+      "filename": "000000519208.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5348580479621887,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.46514198184013367,
+        "authentic": 0.5348580479621887
+      },
+      "filename": "000000520301.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5852535963058472,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4147464334964752,
+        "authentic": 0.5852535963058472
+      },
+      "filename": "000000520871.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8106664419174194,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8106664419174194,
+        "authentic": 0.18933352828025818
+      },
+      "filename": "000000521052.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5846520066261292,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5846520066261292,
+        "authentic": 0.41534796357154846
+      },
+      "filename": "000000521509.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6143020391464233,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3856979310512543,
+        "authentic": 0.6143020391464233
+      },
+      "filename": "000000521540.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7840551137924194,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7840551137924194,
+        "authentic": 0.21594491600990295
+      },
+      "filename": "000000521719.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7639124989509583,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.23608747124671936,
+        "authentic": 0.7639124989509583
+      },
+      "filename": "000000522007.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5654350519180298,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5654350519180298,
+        "authentic": 0.4345649182796478
+      },
+      "filename": "000000523175.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.863463819026947,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.863463819026947,
+        "authentic": 0.1365361362695694
+      },
+      "filename": "000000523807.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.955291211605072,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.955291211605072,
+        "authentic": 0.044708795845508575
+      },
+      "filename": "000000524280.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.875547468662262,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.12445253878831863,
+        "authentic": 0.875547468662262
+      },
+      "filename": "000000524850.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5685012936592102,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5685012936592102,
+        "authentic": 0.43149879574775696
+      },
+      "filename": "000000529528.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.517509937286377,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4824901521205902,
+        "authentic": 0.517509937286377
+      },
+      "filename": "000000532530.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5889467597007751,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5889467597007751,
+        "authentic": 0.41105329990386963
+      },
+      "filename": "000000532901.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6154734492301941,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3845265209674835,
+        "authentic": 0.6154734492301941
+      },
+      "filename": "000000534041.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5192318558692932,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4807681739330292,
+        "authentic": 0.5192318558692932
+      },
+      "filename": "000000534605.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6613301038742065,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6613301038742065,
+        "authentic": 0.33866989612579346
+      },
+      "filename": "000000534827.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6711147427558899,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6711147427558899,
+        "authentic": 0.3288852572441101
+      },
+      "filename": "000000537153.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5716599822044373,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5716599822044373,
+        "authentic": 0.42833998799324036
+      },
+      "filename": "000000537827.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7381191253662109,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7381191253662109,
+        "authentic": 0.26188087463378906
+      },
+      "filename": "000000538364.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5835234522819519,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4164765775203705,
+        "authentic": 0.5835234522819519
+      },
+      "filename": "000000539883.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6741597056388855,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6741597056388855,
+        "authentic": 0.3258403241634369
+      },
+      "filename": "000000539962.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5740079283714294,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5740079283714294,
+        "authentic": 0.42599204182624817
+      },
+      "filename": "000000542776.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7670035362243652,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.23299646377563477,
+        "authentic": 0.7670035362243652
+      },
+      "filename": "000000543047.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5733119249343872,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5733119249343872,
+        "authentic": 0.4266881048679352
+      },
+      "filename": "000000544519.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.763412356376648,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.763412356376648,
+        "authentic": 0.23658764362335205
+      },
+      "filename": "000000544605.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5557228922843933,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4442770481109619,
+        "authentic": 0.5557228922843933
+      },
+      "filename": "000000546976.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9180195331573486,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9180195331573486,
+        "authentic": 0.08198050409555435
+      },
+      "filename": "000000550084.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.675491988658905,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.675491988658905,
+        "authentic": 0.32450801134109497
+      },
+      "filename": "000000552612.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5559036731719971,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5559036731719971,
+        "authentic": 0.44409632682800293
+      },
+      "filename": "000000553664.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6848979592323303,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3151020407676697,
+        "authentic": 0.6848979592323303
+      },
+      "filename": "000000553731.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6773335337638855,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6773335337638855,
+        "authentic": 0.3226664960384369
+      },
+      "filename": "000000554002.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6620146036148071,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6620146036148071,
+        "authentic": 0.3379853665828705
+      },
+      "filename": "000000555009.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7716354727745056,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7716354727745056,
+        "authentic": 0.22836452722549438
+      },
+      "filename": "000000557501.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7514405250549316,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.24855946004390717,
+        "authentic": 0.7514405250549316
+      },
+      "filename": "000000558854.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6154912710189819,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6154912710189819,
+        "authentic": 0.3845086991786957
+      },
+      "filename": "000000559513.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.720879077911377,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.720879077911377,
+        "authentic": 0.27912092208862305
+      },
+      "filename": "000000560011.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.623599648475647,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3764003813266754,
+        "authentic": 0.623599648475647
+      },
+      "filename": "000000561465.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.929008424282074,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.929008424282074,
+        "authentic": 0.07099154591560364
+      },
+      "filename": "000000561889.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6453769207000732,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6453769207000732,
+        "authentic": 0.35462307929992676
+      },
+      "filename": "000000561958.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8276446461677551,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8276446461677551,
+        "authentic": 0.17235535383224487
+      },
+      "filename": "000000562448.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8657111525535583,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8657111525535583,
+        "authentic": 0.13428881764411926
+      },
+      "filename": "000000562818.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5885416865348816,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4114583432674408,
+        "authentic": 0.5885416865348816
+      },
+      "filename": "000000565391.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.9397894144058228,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.9397894144058228,
+        "authentic": 0.06021062284708023
+      },
+      "filename": "000000565962.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5113977789878845,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4886021912097931,
+        "authentic": 0.5113977789878845
+      },
+      "filename": "000000566758.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.551470935344696,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.44852906465530396,
+        "authentic": 0.551470935344696
+      },
+      "filename": "000000566923.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.8085103034973145,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.19148968160152435,
+        "authentic": 0.8085103034973145
+      },
+      "filename": "000000571313.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7573912739753723,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7573912739753723,
+        "authentic": 0.24260875582695007
+      },
+      "filename": "000000571598.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5854867696762085,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4145132303237915,
+        "authentic": 0.5854867696762085
+      },
+      "filename": "000000571804.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7512438893318176,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7512438893318176,
+        "authentic": 0.24875609576702118
+      },
+      "filename": "000000572388.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.6535423994064331,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.3464576303958893,
+        "authentic": 0.6535423994064331
+      },
+      "filename": "000000574823.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.5925547480583191,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.4074452221393585,
+        "authentic": 0.5925547480583191
+      },
+      "filename": "000000577584.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.6652776002883911,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.6652776002883911,
+        "authentic": 0.3347223997116089
+      },
+      "filename": "000000577735.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.7107455134391785,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.7107455134391785,
+        "authentic": 0.28925448656082153
+      },
+      "filename": "000000577976.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.5980963706970215,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.5980963706970215,
+        "authentic": 0.4019036293029785
+      },
+      "filename": "000000578922.jpg"
+    },
+    {
+      "is_authentic": true,
+      "confidence": 0.7332894206047058,
+      "label": "AUTHENTIC (Watermarked)",
+      "probabilities": {
+        "fake": 0.26671063899993896,
+        "authentic": 0.7332894206047058
+      },
+      "filename": "000000579158.jpg"
+    },
+    {
+      "is_authentic": false,
+      "confidence": 0.8118940591812134,
+      "label": "FAKE (No Watermark)",
+      "probabilities": {
+        "fake": 0.8118940591812134,
+        "authentic": 0.1881059855222702
+      },
+      "filename": "000000579900.jpg"
+    }
+  ]
+}
